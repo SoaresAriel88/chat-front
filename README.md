@@ -43,6 +43,10 @@ Build for production with `npm run build`.
 - There are no automated tests yet.
 - Some dependencies use the `latest` tag instead of pinned versions.
 
+## Repository history
+
+This repository is a clean snapshot of the project. The original development history was not published.
+
 ## Author
 
 Ariel Soares Lobo · [LinkedIn](https://linkedin.com/in/ariel-soares772) · [GitHub](https://github.com/SoaresAriel88)
