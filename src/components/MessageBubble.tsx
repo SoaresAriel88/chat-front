@@ -289,10 +289,10 @@ export function MessageBubble({
       {isOwnMessage && (
         <div
           className="platform-message-mark"
-          aria-label="Mensagem enviada pela Sertanus Tecnologia"
-          title="Sertanus Tecnologia"
+          aria-label="Mensagem enviada pela Chat Omnichannel"
+          title="Chat Omnichannel"
         >
-          <img src={platformLogo} alt="Sertanus Tecnologia" />
+          <img src={platformLogo} alt="Chat Omnichannel" />
         </div>
       )}
 
