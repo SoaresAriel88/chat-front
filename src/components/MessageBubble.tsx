@@ -16,7 +16,6 @@ import type { ReactNode } from 'react';
 import { getCurrentUser } from '../lib/currentUser';
 import type { Message } from '../types/chat';
 import { Avatar } from './Avatar';
-import platformLogo from '../assets/image.png';
 
 type MessageBubbleProps = {
   message: Message;
@@ -284,16 +283,6 @@ export function MessageBubble({
           status={authorStatus}
           imageUrl={message.contact?.avatarUrl}
         />
-      )}
-
-      {isOwnMessage && (
-        <div
-          className="platform-message-mark"
-          aria-label="Mensagem enviada pela Chat Omnichannel"
-          title="Chat Omnichannel"
-        >
-          <img src={platformLogo} alt="Chat Omnichannel" />
-        </div>
       )}
 
       <div className={`message-bubble ${isOwnMessage ? 'own' : ''}`}>
